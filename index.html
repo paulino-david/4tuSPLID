@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/styles.css">
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Press+Start+2P&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+
+    <!-- Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="title">
+        <samp>SPLI</samp><samp>TTER</samp>
+    </div>
+
+    <div class="calculadora">
+
+        <section class="calc">
+
+            <div>
+                <label for="">Bill</label>
+                <div class="input">
+                    <samp>$</samp><input type="number" placeholder="0.00" min="0.00" step="0.01" id="bill">
+                </div>
+            </div>
+
+            <div>
+                <label for="">Select Tip %</label>
+
+                <div class="porcentages"">
+                    <div><button class="persentage">5%</button><button class="persentage">10%</button><button
+                            class="persentage">15%</button></div>
+                    <div><button class="persentage">25%</button><button class="persentage">50%</button><input
+                            class="input" type="number" placeholder="0.00" name="" id="custom" min="0"></div>
+                </div>
+            </div>
+
+            <div>
+                <div class="personas">
+                    <label for="">Number of person</label>
+                    <label for="" class="msg" id="msg"></label>
+                </div>
+                <div class="input" id="input_personas">
+                    <samp><i class="fa-solid fa-user icon"></i></samp><input type="text" name="" placeholder="0" id="personas">
+                </div>
+            </div>
+        </section>
+
+
+        <section class="results">
+            <div class="totales">
+                <div class='total'>
+                    <div>
+                        <div class="tip">Tip Amount</div>
+                        <div>/person</div>
+                    </div>
+
+                    <h1 id="x_persona">$0.00</h1>
+                </div>
+
+                <div class="total">
+                    <div>
+                        <div class="tip">Total</div>
+                        <div>/person</div>
+                    </div>
+
+                    <h1 id="total">$0.00</h1>
+                </div>
+            </div>
+
+            <div class="reset">
+                <button id="reset">RESET</button>
+            </div>
+
+
+        </section>
+    </div>
+
+    <script src="./js/script.js"></script>
+
+</body>
+
+</html>
